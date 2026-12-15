@@ -68,11 +68,8 @@ scientific-figure-caption-evaluation/
 │
 ├── scientific_figure_caption_evaluation.ipynb
 ├── README.md
-├── recall_metrics.png
-├── SigLIP_Failure_Report.pdf
-├── scicap_1000_cleaned.csv
-│
-└── sample_images/
+├── Reports
+├── dataset
 ```
 
 ## How to Run
@@ -107,7 +104,7 @@ This project uses pretrained models without training or fine-tuning them. SigLIP
 **Ajay K**
 
 
-GitHub: [Add your GitHub profile link](https://github.com/)
+GitHub: [Add your GitHub profile link](https://github.com/Ajay-Dev-Works/scientific-figure-caption-evaluation)
 
 ---
 
